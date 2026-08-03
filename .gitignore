@@ -1,0 +1,45 @@
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Data files (do not commit raw data)
+*.csv
+*.json
+*.xml
+*.zip
+data/
+raw-data/
+
+# Environment & credentials
+.env
+.env.*
+*.env
+credentials.*
+config.json
+secrets.*
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# NiFi runtime
+*.flow.xml.gz
+nifi-*-repository/
